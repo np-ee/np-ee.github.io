@@ -1,1 +1,482 @@
-[]
+[
+  {
+    "startDateTime": "2026-12-09T23:00:00Z",
+    "endDateTime": "2026-12-09T23:15:00Z",
+    "priceEurMWh": 212.69
+  },
+  {
+    "startDateTime": "2026-12-09T23:15:00Z",
+    "endDateTime": "2026-12-09T23:30:00Z",
+    "priceEurMWh": 190.13
+  },
+  {
+    "startDateTime": "2026-12-09T23:30:00Z",
+    "endDateTime": "2026-12-09T23:45:00Z",
+    "priceEurMWh": 215.07
+  },
+  {
+    "startDateTime": "2026-12-09T23:45:00Z",
+    "endDateTime": "2026-12-10T00:00:00Z",
+    "priceEurMWh": 214.83
+  },
+  {
+    "startDateTime": "2026-12-10T00:00:00Z",
+    "endDateTime": "2026-12-10T00:15:00Z",
+    "priceEurMWh": 215.54
+  },
+  {
+    "startDateTime": "2026-12-10T00:15:00Z",
+    "endDateTime": "2026-12-10T00:30:00Z",
+    "priceEurMWh": 174.5
+  },
+  {
+    "startDateTime": "2026-12-10T00:30:00Z",
+    "endDateTime": "2026-12-10T00:45:00Z",
+    "priceEurMWh": 168.12
+  },
+  {
+    "startDateTime": "2026-12-10T00:45:00Z",
+    "endDateTime": "2026-12-10T01:00:00Z",
+    "priceEurMWh": 163.66
+  },
+  {
+    "startDateTime": "2026-12-10T01:00:00Z",
+    "endDateTime": "2026-12-10T01:15:00Z",
+    "priceEurMWh": 177.41
+  },
+  {
+    "startDateTime": "2026-12-10T01:15:00Z",
+    "endDateTime": "2026-12-10T01:30:00Z",
+    "priceEurMWh": 168.94
+  },
+  {
+    "startDateTime": "2026-12-10T01:30:00Z",
+    "endDateTime": "2026-12-10T01:45:00Z",
+    "priceEurMWh": 161.1
+  },
+  {
+    "startDateTime": "2026-12-10T01:45:00Z",
+    "endDateTime": "2026-12-10T02:00:00Z",
+    "priceEurMWh": 155.56
+  },
+  {
+    "startDateTime": "2026-12-10T02:00:00Z",
+    "endDateTime": "2026-12-10T02:15:00Z",
+    "priceEurMWh": 189.73
+  },
+  {
+    "startDateTime": "2026-12-10T02:15:00Z",
+    "endDateTime": "2026-12-10T02:30:00Z",
+    "priceEurMWh": 172.03
+  },
+  {
+    "startDateTime": "2026-12-10T02:30:00Z",
+    "endDateTime": "2026-12-10T02:45:00Z",
+    "priceEurMWh": 150
+  },
+  {
+    "startDateTime": "2026-12-10T02:45:00Z",
+    "endDateTime": "2026-12-10T03:00:00Z",
+    "priceEurMWh": 141.99
+  },
+  {
+    "startDateTime": "2026-12-10T03:00:00Z",
+    "endDateTime": "2026-12-10T03:15:00Z",
+    "priceEurMWh": 188.34
+  },
+  {
+    "startDateTime": "2026-12-10T03:15:00Z",
+    "endDateTime": "2026-12-10T03:30:00Z",
+    "priceEurMWh": 180.65
+  },
+  {
+    "startDateTime": "2026-12-10T03:30:00Z",
+    "endDateTime": "2026-12-10T03:45:00Z",
+    "priceEurMWh": 187.52
+  },
+  {
+    "startDateTime": "2026-12-10T03:45:00Z",
+    "endDateTime": "2026-12-10T04:00:00Z",
+    "priceEurMWh": 183.02
+  },
+  {
+    "startDateTime": "2026-12-10T04:00:00Z",
+    "endDateTime": "2026-12-10T04:15:00Z",
+    "priceEurMWh": 158.85
+  },
+  {
+    "startDateTime": "2026-12-10T04:15:00Z",
+    "endDateTime": "2026-12-10T04:30:00Z",
+    "priceEurMWh": 174.61
+  },
+  {
+    "startDateTime": "2026-12-10T04:30:00Z",
+    "endDateTime": "2026-12-10T04:45:00Z",
+    "priceEurMWh": 174.94
+  },
+  {
+    "startDateTime": "2026-12-10T04:45:00Z",
+    "endDateTime": "2026-12-10T05:00:00Z",
+    "priceEurMWh": 181.06
+  },
+  {
+    "startDateTime": "2026-12-10T05:00:00Z",
+    "endDateTime": "2026-12-10T05:15:00Z",
+    "priceEurMWh": 206.88
+  },
+  {
+    "startDateTime": "2026-12-10T05:15:00Z",
+    "endDateTime": "2026-12-10T05:30:00Z",
+    "priceEurMWh": 187.94
+  },
+  {
+    "startDateTime": "2026-12-10T05:30:00Z",
+    "endDateTime": "2026-12-10T05:45:00Z",
+    "priceEurMWh": 185.59
+  },
+  {
+    "startDateTime": "2026-12-10T05:45:00Z",
+    "endDateTime": "2026-12-10T06:00:00Z",
+    "priceEurMWh": 185.59
+  },
+  {
+    "startDateTime": "2026-12-10T06:00:00Z",
+    "endDateTime": "2026-12-10T06:15:00Z",
+    "priceEurMWh": 197.54
+  },
+  {
+    "startDateTime": "2026-12-10T06:15:00Z",
+    "endDateTime": "2026-12-10T06:30:00Z",
+    "priceEurMWh": 210.38
+  },
+  {
+    "startDateTime": "2026-12-10T06:30:00Z",
+    "endDateTime": "2026-12-10T06:45:00Z",
+    "priceEurMWh": 217.61
+  },
+  {
+    "startDateTime": "2026-12-10T06:45:00Z",
+    "endDateTime": "2026-12-10T07:00:00Z",
+    "priceEurMWh": 220.43
+  },
+  {
+    "startDateTime": "2026-12-10T07:00:00Z",
+    "endDateTime": "2026-12-10T07:15:00Z",
+    "priceEurMWh": 214.39
+  },
+  {
+    "startDateTime": "2026-12-10T07:15:00Z",
+    "endDateTime": "2026-12-10T07:30:00Z",
+    "priceEurMWh": 219.97
+  },
+  {
+    "startDateTime": "2026-12-10T07:30:00Z",
+    "endDateTime": "2026-12-10T07:45:00Z",
+    "priceEurMWh": 218.9
+  },
+  {
+    "startDateTime": "2026-12-10T07:45:00Z",
+    "endDateTime": "2026-12-10T08:00:00Z",
+    "priceEurMWh": 210.37
+  },
+  {
+    "startDateTime": "2026-12-10T08:00:00Z",
+    "endDateTime": "2026-12-10T08:15:00Z",
+    "priceEurMWh": 174.5
+  },
+  {
+    "startDateTime": "2026-12-10T08:15:00Z",
+    "endDateTime": "2026-12-10T08:30:00Z",
+    "priceEurMWh": 174.5
+  },
+  {
+    "startDateTime": "2026-12-10T08:30:00Z",
+    "endDateTime": "2026-12-10T08:45:00Z",
+    "priceEurMWh": 192.69
+  },
+  {
+    "startDateTime": "2026-12-10T08:45:00Z",
+    "endDateTime": "2026-12-10T09:00:00Z",
+    "priceEurMWh": 174.49
+  },
+  {
+    "startDateTime": "2026-12-10T09:00:00Z",
+    "endDateTime": "2026-12-10T09:15:00Z",
+    "priceEurMWh": 231.64
+  },
+  {
+    "startDateTime": "2026-12-10T09:15:00Z",
+    "endDateTime": "2026-12-10T09:30:00Z",
+    "priceEurMWh": 221.42
+  },
+  {
+    "startDateTime": "2026-12-10T09:30:00Z",
+    "endDateTime": "2026-12-10T09:45:00Z",
+    "priceEurMWh": 217.69
+  },
+  {
+    "startDateTime": "2026-12-10T09:45:00Z",
+    "endDateTime": "2026-12-10T10:00:00Z",
+    "priceEurMWh": 212.72
+  },
+  {
+    "startDateTime": "2026-12-10T10:00:00Z",
+    "endDateTime": "2026-12-10T10:15:00Z",
+    "priceEurMWh": 215.18
+  },
+  {
+    "startDateTime": "2026-12-10T10:15:00Z",
+    "endDateTime": "2026-12-10T10:30:00Z",
+    "priceEurMWh": 216.3
+  },
+  {
+    "startDateTime": "2026-12-10T10:30:00Z",
+    "endDateTime": "2026-12-10T10:45:00Z",
+    "priceEurMWh": 217.19
+  },
+  {
+    "startDateTime": "2026-12-10T10:45:00Z",
+    "endDateTime": "2026-12-10T11:00:00Z",
+    "priceEurMWh": 217.36
+  },
+  {
+    "startDateTime": "2026-12-10T11:00:00Z",
+    "endDateTime": "2026-12-10T11:15:00Z",
+    "priceEurMWh": 215.43
+  },
+  {
+    "startDateTime": "2026-12-10T11:15:00Z",
+    "endDateTime": "2026-12-10T11:30:00Z",
+    "priceEurMWh": 208.53
+  },
+  {
+    "startDateTime": "2026-12-10T11:30:00Z",
+    "endDateTime": "2026-12-10T11:45:00Z",
+    "priceEurMWh": 210.31
+  },
+  {
+    "startDateTime": "2026-12-10T11:45:00Z",
+    "endDateTime": "2026-12-10T12:00:00Z",
+    "priceEurMWh": 208.55
+  },
+  {
+    "startDateTime": "2026-12-10T12:00:00Z",
+    "endDateTime": "2026-12-10T12:15:00Z",
+    "priceEurMWh": 214.92
+  },
+  {
+    "startDateTime": "2026-12-10T12:15:00Z",
+    "endDateTime": "2026-12-10T12:30:00Z",
+    "priceEurMWh": 207.78
+  },
+  {
+    "startDateTime": "2026-12-10T12:30:00Z",
+    "endDateTime": "2026-12-10T12:45:00Z",
+    "priceEurMWh": 204.28
+  },
+  {
+    "startDateTime": "2026-12-10T12:45:00Z",
+    "endDateTime": "2026-12-10T13:00:00Z",
+    "priceEurMWh": 192.69
+  },
+  {
+    "startDateTime": "2026-12-10T13:00:00Z",
+    "endDateTime": "2026-12-10T13:15:00Z",
+    "priceEurMWh": 174.5
+  },
+  {
+    "startDateTime": "2026-12-10T13:15:00Z",
+    "endDateTime": "2026-12-10T13:30:00Z",
+    "priceEurMWh": 174.49
+  },
+  {
+    "startDateTime": "2026-12-10T13:30:00Z",
+    "endDateTime": "2026-12-10T13:45:00Z",
+    "priceEurMWh": 174.49
+  },
+  {
+    "startDateTime": "2026-12-10T13:45:00Z",
+    "endDateTime": "2026-12-10T14:00:00Z",
+    "priceEurMWh": 174.49
+  },
+  {
+    "startDateTime": "2026-12-10T14:00:00Z",
+    "endDateTime": "2026-12-10T14:15:00Z",
+    "priceEurMWh": 160
+  },
+  {
+    "startDateTime": "2026-12-10T14:15:00Z",
+    "endDateTime": "2026-12-10T14:30:00Z",
+    "priceEurMWh": 174.49
+  },
+  {
+    "startDateTime": "2026-12-10T14:30:00Z",
+    "endDateTime": "2026-12-10T14:45:00Z",
+    "priceEurMWh": 202.78
+  },
+  {
+    "startDateTime": "2026-12-10T14:45:00Z",
+    "endDateTime": "2026-12-10T15:00:00Z",
+    "priceEurMWh": 124.8
+  },
+  {
+    "startDateTime": "2026-12-10T15:00:00Z",
+    "endDateTime": "2026-12-10T15:15:00Z",
+    "priceEurMWh": 120
+  },
+  {
+    "startDateTime": "2026-12-10T15:15:00Z",
+    "endDateTime": "2026-12-10T15:30:00Z",
+    "priceEurMWh": 114.01
+  },
+  {
+    "startDateTime": "2026-12-10T15:30:00Z",
+    "endDateTime": "2026-12-10T15:45:00Z",
+    "priceEurMWh": 116.02
+  },
+  {
+    "startDateTime": "2026-12-10T15:45:00Z",
+    "endDateTime": "2026-12-10T16:00:00Z",
+    "priceEurMWh": 111.3
+  },
+  {
+    "startDateTime": "2026-12-10T16:00:00Z",
+    "endDateTime": "2026-12-10T16:15:00Z",
+    "priceEurMWh": 150
+  },
+  {
+    "startDateTime": "2026-12-10T16:15:00Z",
+    "endDateTime": "2026-12-10T16:30:00Z",
+    "priceEurMWh": 120
+  },
+  {
+    "startDateTime": "2026-12-10T16:30:00Z",
+    "endDateTime": "2026-12-10T16:45:00Z",
+    "priceEurMWh": 117.96
+  },
+  {
+    "startDateTime": "2026-12-10T16:45:00Z",
+    "endDateTime": "2026-12-10T17:00:00Z",
+    "priceEurMWh": 111.3
+  },
+  {
+    "startDateTime": "2026-12-10T17:00:00Z",
+    "endDateTime": "2026-12-10T17:15:00Z",
+    "priceEurMWh": 111.29
+  },
+  {
+    "startDateTime": "2026-12-10T17:15:00Z",
+    "endDateTime": "2026-12-10T17:30:00Z",
+    "priceEurMWh": 108.31
+  },
+  {
+    "startDateTime": "2026-12-10T17:30:00Z",
+    "endDateTime": "2026-12-10T17:45:00Z",
+    "priceEurMWh": 101.68
+  },
+  {
+    "startDateTime": "2026-12-10T17:45:00Z",
+    "endDateTime": "2026-12-10T18:00:00Z",
+    "priceEurMWh": 111.29
+  },
+  {
+    "startDateTime": "2026-12-10T18:00:00Z",
+    "endDateTime": "2026-12-10T18:15:00Z",
+    "priceEurMWh": 150
+  },
+  {
+    "startDateTime": "2026-12-10T18:15:00Z",
+    "endDateTime": "2026-12-10T18:30:00Z",
+    "priceEurMWh": 120
+  },
+  {
+    "startDateTime": "2026-12-10T18:30:00Z",
+    "endDateTime": "2026-12-10T18:45:00Z",
+    "priceEurMWh": 184.23
+  },
+  {
+    "startDateTime": "2026-12-10T18:45:00Z",
+    "endDateTime": "2026-12-10T19:00:00Z",
+    "priceEurMWh": 173.15
+  },
+  {
+    "startDateTime": "2026-12-10T19:00:00Z",
+    "endDateTime": "2026-12-10T19:15:00Z",
+    "priceEurMWh": 156.74
+  },
+  {
+    "startDateTime": "2026-12-10T19:15:00Z",
+    "endDateTime": "2026-12-10T19:30:00Z",
+    "priceEurMWh": 161.99
+  },
+  {
+    "startDateTime": "2026-12-10T19:30:00Z",
+    "endDateTime": "2026-12-10T19:45:00Z",
+    "priceEurMWh": 161.99
+  },
+  {
+    "startDateTime": "2026-12-10T19:45:00Z",
+    "endDateTime": "2026-12-10T20:00:00Z",
+    "priceEurMWh": 150.01
+  },
+  {
+    "startDateTime": "2026-12-10T20:00:00Z",
+    "endDateTime": "2026-12-10T20:15:00Z",
+    "priceEurMWh": 150
+  },
+  {
+    "startDateTime": "2026-12-10T20:15:00Z",
+    "endDateTime": "2026-12-10T20:30:00Z",
+    "priceEurMWh": 111.29
+  },
+  {
+    "startDateTime": "2026-12-10T20:30:00Z",
+    "endDateTime": "2026-12-10T20:45:00Z",
+    "priceEurMWh": 95.54
+  },
+  {
+    "startDateTime": "2026-12-10T20:45:00Z",
+    "endDateTime": "2026-12-10T21:00:00Z",
+    "priceEurMWh": 74.02
+  },
+  {
+    "startDateTime": "2026-12-10T21:00:00Z",
+    "endDateTime": "2026-12-10T21:15:00Z",
+    "priceEurMWh": 100
+  },
+  {
+    "startDateTime": "2026-12-10T21:15:00Z",
+    "endDateTime": "2026-12-10T21:30:00Z",
+    "priceEurMWh": 99.99
+  },
+  {
+    "startDateTime": "2026-12-10T21:30:00Z",
+    "endDateTime": "2026-12-10T21:45:00Z",
+    "priceEurMWh": 99.02
+  },
+  {
+    "startDateTime": "2026-12-10T21:45:00Z",
+    "endDateTime": "2026-12-10T22:00:00Z",
+    "priceEurMWh": 94.12
+  },
+  {
+    "startDateTime": "2026-12-10T22:00:00Z",
+    "endDateTime": "2026-12-10T22:15:00Z",
+    "priceEurMWh": 69.44
+  },
+  {
+    "startDateTime": "2026-12-10T22:15:00Z",
+    "endDateTime": "2026-12-10T22:30:00Z",
+    "priceEurMWh": 90.88
+  },
+  {
+    "startDateTime": "2026-12-10T22:30:00Z",
+    "endDateTime": "2026-12-10T22:45:00Z",
+    "priceEurMWh": 74.89
+  },
+  {
+    "startDateTime": "2026-12-10T22:45:00Z",
+    "endDateTime": "2026-12-10T23:00:00Z",
+    "priceEurMWh": 75.21
+  }
+]
