@@ -1,1 +1,482 @@
-[]
+[
+  {
+    "startDateTime": "2026-12-31T23:00:00Z",
+    "endDateTime": "2026-12-31T23:15:00Z",
+    "priceEurMWh": 63.76
+  },
+  {
+    "startDateTime": "2026-12-31T23:15:00Z",
+    "endDateTime": "2026-12-31T23:30:00Z",
+    "priceEurMWh": 54.15
+  },
+  {
+    "startDateTime": "2026-12-31T23:30:00Z",
+    "endDateTime": "2026-12-31T23:45:00Z",
+    "priceEurMWh": 47.66
+  },
+  {
+    "startDateTime": "2026-12-31T23:45:00Z",
+    "endDateTime": "2027-01-01T00:00:00Z",
+    "priceEurMWh": 42.68
+  },
+  {
+    "startDateTime": "2027-01-01T00:00:00Z",
+    "endDateTime": "2027-01-01T00:15:00Z",
+    "priceEurMWh": 51.21
+  },
+  {
+    "startDateTime": "2027-01-01T00:15:00Z",
+    "endDateTime": "2027-01-01T00:30:00Z",
+    "priceEurMWh": 48.97
+  },
+  {
+    "startDateTime": "2027-01-01T00:30:00Z",
+    "endDateTime": "2027-01-01T00:45:00Z",
+    "priceEurMWh": 47.55
+  },
+  {
+    "startDateTime": "2027-01-01T00:45:00Z",
+    "endDateTime": "2027-01-01T01:00:00Z",
+    "priceEurMWh": 44.02
+  },
+  {
+    "startDateTime": "2027-01-01T01:00:00Z",
+    "endDateTime": "2027-01-01T01:15:00Z",
+    "priceEurMWh": 51.2
+  },
+  {
+    "startDateTime": "2027-01-01T01:15:00Z",
+    "endDateTime": "2027-01-01T01:30:00Z",
+    "priceEurMWh": 48.85
+  },
+  {
+    "startDateTime": "2027-01-01T01:30:00Z",
+    "endDateTime": "2027-01-01T01:45:00Z",
+    "priceEurMWh": 47.71
+  },
+  {
+    "startDateTime": "2027-01-01T01:45:00Z",
+    "endDateTime": "2027-01-01T02:00:00Z",
+    "priceEurMWh": 44.84
+  },
+  {
+    "startDateTime": "2027-01-01T02:00:00Z",
+    "endDateTime": "2027-01-01T02:15:00Z",
+    "priceEurMWh": 48.1
+  },
+  {
+    "startDateTime": "2027-01-01T02:15:00Z",
+    "endDateTime": "2027-01-01T02:30:00Z",
+    "priceEurMWh": 48.07
+  },
+  {
+    "startDateTime": "2027-01-01T02:30:00Z",
+    "endDateTime": "2027-01-01T02:45:00Z",
+    "priceEurMWh": 47.04
+  },
+  {
+    "startDateTime": "2027-01-01T02:45:00Z",
+    "endDateTime": "2027-01-01T03:00:00Z",
+    "priceEurMWh": 48.46
+  },
+  {
+    "startDateTime": "2027-01-01T03:00:00Z",
+    "endDateTime": "2027-01-01T03:15:00Z",
+    "priceEurMWh": 48.14
+  },
+  {
+    "startDateTime": "2027-01-01T03:15:00Z",
+    "endDateTime": "2027-01-01T03:30:00Z",
+    "priceEurMWh": 46
+  },
+  {
+    "startDateTime": "2027-01-01T03:30:00Z",
+    "endDateTime": "2027-01-01T03:45:00Z",
+    "priceEurMWh": 48.67
+  },
+  {
+    "startDateTime": "2027-01-01T03:45:00Z",
+    "endDateTime": "2027-01-01T04:00:00Z",
+    "priceEurMWh": 47.27
+  },
+  {
+    "startDateTime": "2027-01-01T04:00:00Z",
+    "endDateTime": "2027-01-01T04:15:00Z",
+    "priceEurMWh": 46.13
+  },
+  {
+    "startDateTime": "2027-01-01T04:15:00Z",
+    "endDateTime": "2027-01-01T04:30:00Z",
+    "priceEurMWh": 48.54
+  },
+  {
+    "startDateTime": "2027-01-01T04:30:00Z",
+    "endDateTime": "2027-01-01T04:45:00Z",
+    "priceEurMWh": 44.57
+  },
+  {
+    "startDateTime": "2027-01-01T04:45:00Z",
+    "endDateTime": "2027-01-01T05:00:00Z",
+    "priceEurMWh": 47.85
+  },
+  {
+    "startDateTime": "2027-01-01T05:00:00Z",
+    "endDateTime": "2027-01-01T05:15:00Z",
+    "priceEurMWh": 45.22
+  },
+  {
+    "startDateTime": "2027-01-01T05:15:00Z",
+    "endDateTime": "2027-01-01T05:30:00Z",
+    "priceEurMWh": 48.08
+  },
+  {
+    "startDateTime": "2027-01-01T05:30:00Z",
+    "endDateTime": "2027-01-01T05:45:00Z",
+    "priceEurMWh": 49.47
+  },
+  {
+    "startDateTime": "2027-01-01T05:45:00Z",
+    "endDateTime": "2027-01-01T06:00:00Z",
+    "priceEurMWh": 50.67
+  },
+  {
+    "startDateTime": "2027-01-01T06:00:00Z",
+    "endDateTime": "2027-01-01T06:15:00Z",
+    "priceEurMWh": 47.65
+  },
+  {
+    "startDateTime": "2027-01-01T06:15:00Z",
+    "endDateTime": "2027-01-01T06:30:00Z",
+    "priceEurMWh": 50.97
+  },
+  {
+    "startDateTime": "2027-01-01T06:30:00Z",
+    "endDateTime": "2027-01-01T06:45:00Z",
+    "priceEurMWh": 56.02
+  },
+  {
+    "startDateTime": "2027-01-01T06:45:00Z",
+    "endDateTime": "2027-01-01T07:00:00Z",
+    "priceEurMWh": 61.7
+  },
+  {
+    "startDateTime": "2027-01-01T07:00:00Z",
+    "endDateTime": "2027-01-01T07:15:00Z",
+    "priceEurMWh": 52.63
+  },
+  {
+    "startDateTime": "2027-01-01T07:15:00Z",
+    "endDateTime": "2027-01-01T07:30:00Z",
+    "priceEurMWh": 58.28
+  },
+  {
+    "startDateTime": "2027-01-01T07:30:00Z",
+    "endDateTime": "2027-01-01T07:45:00Z",
+    "priceEurMWh": 60.03
+  },
+  {
+    "startDateTime": "2027-01-01T07:45:00Z",
+    "endDateTime": "2027-01-01T08:00:00Z",
+    "priceEurMWh": 66.5
+  },
+  {
+    "startDateTime": "2027-01-01T08:00:00Z",
+    "endDateTime": "2027-01-01T08:15:00Z",
+    "priceEurMWh": 56.71
+  },
+  {
+    "startDateTime": "2027-01-01T08:15:00Z",
+    "endDateTime": "2027-01-01T08:30:00Z",
+    "priceEurMWh": 61.09
+  },
+  {
+    "startDateTime": "2027-01-01T08:30:00Z",
+    "endDateTime": "2027-01-01T08:45:00Z",
+    "priceEurMWh": 65.8
+  },
+  {
+    "startDateTime": "2027-01-01T08:45:00Z",
+    "endDateTime": "2027-01-01T09:00:00Z",
+    "priceEurMWh": 70.44
+  },
+  {
+    "startDateTime": "2027-01-01T09:00:00Z",
+    "endDateTime": "2027-01-01T09:15:00Z",
+    "priceEurMWh": 58.74
+  },
+  {
+    "startDateTime": "2027-01-01T09:15:00Z",
+    "endDateTime": "2027-01-01T09:30:00Z",
+    "priceEurMWh": 64.32
+  },
+  {
+    "startDateTime": "2027-01-01T09:30:00Z",
+    "endDateTime": "2027-01-01T09:45:00Z",
+    "priceEurMWh": 66.41
+  },
+  {
+    "startDateTime": "2027-01-01T09:45:00Z",
+    "endDateTime": "2027-01-01T10:00:00Z",
+    "priceEurMWh": 70.03
+  },
+  {
+    "startDateTime": "2027-01-01T10:00:00Z",
+    "endDateTime": "2027-01-01T10:15:00Z",
+    "priceEurMWh": 64.04
+  },
+  {
+    "startDateTime": "2027-01-01T10:15:00Z",
+    "endDateTime": "2027-01-01T10:30:00Z",
+    "priceEurMWh": 68.12
+  },
+  {
+    "startDateTime": "2027-01-01T10:30:00Z",
+    "endDateTime": "2027-01-01T10:45:00Z",
+    "priceEurMWh": 69.28
+  },
+  {
+    "startDateTime": "2027-01-01T10:45:00Z",
+    "endDateTime": "2027-01-01T11:00:00Z",
+    "priceEurMWh": 69.83
+  },
+  {
+    "startDateTime": "2027-01-01T11:00:00Z",
+    "endDateTime": "2027-01-01T11:15:00Z",
+    "priceEurMWh": 65.64
+  },
+  {
+    "startDateTime": "2027-01-01T11:15:00Z",
+    "endDateTime": "2027-01-01T11:30:00Z",
+    "priceEurMWh": 65.06
+  },
+  {
+    "startDateTime": "2027-01-01T11:30:00Z",
+    "endDateTime": "2027-01-01T11:45:00Z",
+    "priceEurMWh": 67.7
+  },
+  {
+    "startDateTime": "2027-01-01T11:45:00Z",
+    "endDateTime": "2027-01-01T12:00:00Z",
+    "priceEurMWh": 67.4
+  },
+  {
+    "startDateTime": "2027-01-01T12:00:00Z",
+    "endDateTime": "2027-01-01T12:15:00Z",
+    "priceEurMWh": 62.43
+  },
+  {
+    "startDateTime": "2027-01-01T12:15:00Z",
+    "endDateTime": "2027-01-01T12:30:00Z",
+    "priceEurMWh": 64
+  },
+  {
+    "startDateTime": "2027-01-01T12:30:00Z",
+    "endDateTime": "2027-01-01T12:45:00Z",
+    "priceEurMWh": 65.2
+  },
+  {
+    "startDateTime": "2027-01-01T12:45:00Z",
+    "endDateTime": "2027-01-01T13:00:00Z",
+    "priceEurMWh": 67.69
+  },
+  {
+    "startDateTime": "2027-01-01T13:00:00Z",
+    "endDateTime": "2027-01-01T13:15:00Z",
+    "priceEurMWh": 54.02
+  },
+  {
+    "startDateTime": "2027-01-01T13:15:00Z",
+    "endDateTime": "2027-01-01T13:30:00Z",
+    "priceEurMWh": 72.43
+  },
+  {
+    "startDateTime": "2027-01-01T13:30:00Z",
+    "endDateTime": "2027-01-01T13:45:00Z",
+    "priceEurMWh": 87.81
+  },
+  {
+    "startDateTime": "2027-01-01T13:45:00Z",
+    "endDateTime": "2027-01-01T14:00:00Z",
+    "priceEurMWh": 97.2
+  },
+  {
+    "startDateTime": "2027-01-01T14:00:00Z",
+    "endDateTime": "2027-01-01T14:15:00Z",
+    "priceEurMWh": 87.81
+  },
+  {
+    "startDateTime": "2027-01-01T14:15:00Z",
+    "endDateTime": "2027-01-01T14:30:00Z",
+    "priceEurMWh": 87.35
+  },
+  {
+    "startDateTime": "2027-01-01T14:30:00Z",
+    "endDateTime": "2027-01-01T14:45:00Z",
+    "priceEurMWh": 79.49
+  },
+  {
+    "startDateTime": "2027-01-01T14:45:00Z",
+    "endDateTime": "2027-01-01T15:00:00Z",
+    "priceEurMWh": 72.33
+  },
+  {
+    "startDateTime": "2027-01-01T15:00:00Z",
+    "endDateTime": "2027-01-01T15:15:00Z",
+    "priceEurMWh": 85.52
+  },
+  {
+    "startDateTime": "2027-01-01T15:15:00Z",
+    "endDateTime": "2027-01-01T15:30:00Z",
+    "priceEurMWh": 82.99
+  },
+  {
+    "startDateTime": "2027-01-01T15:30:00Z",
+    "endDateTime": "2027-01-01T15:45:00Z",
+    "priceEurMWh": 75.67
+  },
+  {
+    "startDateTime": "2027-01-01T15:45:00Z",
+    "endDateTime": "2027-01-01T16:00:00Z",
+    "priceEurMWh": 69.96
+  },
+  {
+    "startDateTime": "2027-01-01T16:00:00Z",
+    "endDateTime": "2027-01-01T16:15:00Z",
+    "priceEurMWh": 81.36
+  },
+  {
+    "startDateTime": "2027-01-01T16:15:00Z",
+    "endDateTime": "2027-01-01T16:30:00Z",
+    "priceEurMWh": 81.35
+  },
+  {
+    "startDateTime": "2027-01-01T16:30:00Z",
+    "endDateTime": "2027-01-01T16:45:00Z",
+    "priceEurMWh": 74.75
+  },
+  {
+    "startDateTime": "2027-01-01T16:45:00Z",
+    "endDateTime": "2027-01-01T17:00:00Z",
+    "priceEurMWh": 73.56
+  },
+  {
+    "startDateTime": "2027-01-01T17:00:00Z",
+    "endDateTime": "2027-01-01T17:15:00Z",
+    "priceEurMWh": 89.77
+  },
+  {
+    "startDateTime": "2027-01-01T17:15:00Z",
+    "endDateTime": "2027-01-01T17:30:00Z",
+    "priceEurMWh": 80.04
+  },
+  {
+    "startDateTime": "2027-01-01T17:30:00Z",
+    "endDateTime": "2027-01-01T17:45:00Z",
+    "priceEurMWh": 73.87
+  },
+  {
+    "startDateTime": "2027-01-01T17:45:00Z",
+    "endDateTime": "2027-01-01T18:00:00Z",
+    "priceEurMWh": 69.58
+  },
+  {
+    "startDateTime": "2027-01-01T18:00:00Z",
+    "endDateTime": "2027-01-01T18:15:00Z",
+    "priceEurMWh": 79.99
+  },
+  {
+    "startDateTime": "2027-01-01T18:15:00Z",
+    "endDateTime": "2027-01-01T18:30:00Z",
+    "priceEurMWh": 72.23
+  },
+  {
+    "startDateTime": "2027-01-01T18:30:00Z",
+    "endDateTime": "2027-01-01T18:45:00Z",
+    "priceEurMWh": 66.1
+  },
+  {
+    "startDateTime": "2027-01-01T18:45:00Z",
+    "endDateTime": "2027-01-01T19:00:00Z",
+    "priceEurMWh": 61.54
+  },
+  {
+    "startDateTime": "2027-01-01T19:00:00Z",
+    "endDateTime": "2027-01-01T19:15:00Z",
+    "priceEurMWh": 80.89
+  },
+  {
+    "startDateTime": "2027-01-01T19:15:00Z",
+    "endDateTime": "2027-01-01T19:30:00Z",
+    "priceEurMWh": 66.57
+  },
+  {
+    "startDateTime": "2027-01-01T19:30:00Z",
+    "endDateTime": "2027-01-01T19:45:00Z",
+    "priceEurMWh": 58.68
+  },
+  {
+    "startDateTime": "2027-01-01T19:45:00Z",
+    "endDateTime": "2027-01-01T20:00:00Z",
+    "priceEurMWh": 53.52
+  },
+  {
+    "startDateTime": "2027-01-01T20:00:00Z",
+    "endDateTime": "2027-01-01T20:15:00Z",
+    "priceEurMWh": 62.29
+  },
+  {
+    "startDateTime": "2027-01-01T20:15:00Z",
+    "endDateTime": "2027-01-01T20:30:00Z",
+    "priceEurMWh": 62.16
+  },
+  {
+    "startDateTime": "2027-01-01T20:30:00Z",
+    "endDateTime": "2027-01-01T20:45:00Z",
+    "priceEurMWh": 60
+  },
+  {
+    "startDateTime": "2027-01-01T20:45:00Z",
+    "endDateTime": "2027-01-01T21:00:00Z",
+    "priceEurMWh": 55.6
+  },
+  {
+    "startDateTime": "2027-01-01T21:00:00Z",
+    "endDateTime": "2027-01-01T21:15:00Z",
+    "priceEurMWh": 67.44
+  },
+  {
+    "startDateTime": "2027-01-01T21:15:00Z",
+    "endDateTime": "2027-01-01T21:30:00Z",
+    "priceEurMWh": 61.2
+  },
+  {
+    "startDateTime": "2027-01-01T21:30:00Z",
+    "endDateTime": "2027-01-01T21:45:00Z",
+    "priceEurMWh": 51.47
+  },
+  {
+    "startDateTime": "2027-01-01T21:45:00Z",
+    "endDateTime": "2027-01-01T22:00:00Z",
+    "priceEurMWh": 48.83
+  },
+  {
+    "startDateTime": "2027-01-01T22:00:00Z",
+    "endDateTime": "2027-01-01T22:15:00Z",
+    "priceEurMWh": 55.01
+  },
+  {
+    "startDateTime": "2027-01-01T22:15:00Z",
+    "endDateTime": "2027-01-01T22:30:00Z",
+    "priceEurMWh": 62.77
+  },
+  {
+    "startDateTime": "2027-01-01T22:30:00Z",
+    "endDateTime": "2027-01-01T22:45:00Z",
+    "priceEurMWh": 50
+  },
+  {
+    "startDateTime": "2027-01-01T22:45:00Z",
+    "endDateTime": "2027-01-01T23:00:00Z",
+    "priceEurMWh": 45.23
+  }
+]
